@@ -1,0 +1,9 @@
+In the DeFi space, where every line of code matters, it's especially important to understand how your decisions will affect pool liquidity. When designing incentives, it's important to not just assume, but to see the actual dynamics before they are reflected in on-chain data.
+
+Fyde provides a liquidity incentive modelling service specifically designed for projects on the Ethereum Virtual Machine. We understand that a key aspect of successful staking and yield farming is fine-tuning liquidity mechanisms such as vesting time locks, liquidity provision rewards, and LP token multipliers.
+
+Our tool allows you to simulate and run stress tests, different liquidity incentive approaches to identify potential bottlenecks and optimise ROI for your pool participants. You can test both high-level strategies, such as hybrid liquidity models, and fine-tune individual contract parameters to maximise efficiency. You can get more information by **contacting me at yakov@fyde.fi**
+
+Fyde supports integration with a variety of on-chain oracles and AMMs (Automated Market Makers), allowing you to take into account current market conditions and adjust your strategies in real-time on or offline. We offer solutions to analyse blockchain data and model interactions between contracts, so you can be sure your pool remains resilient even as macroeconomic conditions change on the network.
+
+Connect Fyde to your EVM project and get access to professional tools to help you take your liquidity management to the next level. We offer everything you need to make your liquidity incentives work not only on paper, but also generate revenue for you.
